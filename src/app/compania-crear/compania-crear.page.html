@@ -1,0 +1,98 @@
+<ion-header>
+  <ion-toolbar color="personalizado">
+    <ion-title class="ion-text-center">Nueva Compania</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <form [formGroup]="compania" (ngSubmit)="guardarDatos()">
+    <ion-grid>
+      <ion-row>
+        <ion-col size="12">
+          <ion-item>
+            <ion-label position="floating" color="primary">Nombre</ion-label>
+            <ion-input type="text" formControlName="nombre" class="form-control"></ion-input>
+          </ion-item>
+          <div id="note" *ngFor="let validation of
+          mensajes_validacion.nombre">
+            <ion-note color="danger" *ngIf="getError('nombre')[(validation.type)]">
+              <ion-icon name="information-circle-outline"></ion-icon> {{
+              validation.message }}
+            </ion-note>
+          </div>
+          <ion-item>
+            <ion-label position="floating" color="primary">Anio de fundacion</ion-label>
+            <ion-input type="text" formControlName="fundacion" class="form-control"></ion-input>
+          </ion-item>
+          <div id="note" *ngFor="let validation of
+        mensajes_validacion.fundacion">
+            <ion-note color="danger" *ngIf="getError('fundacion')[(validation.type)]">
+              <ion-icon name="information-circle-outline"></ion-icon> {{
+              validation.message }}
+            </ion-note>
+          </div>
+          <ion-item>
+            <ion-label position="floating" color="primary">Id del Pais</ion-label>
+            <ion-input type="text" formControlName="pais_id" class="form-control"></ion-input>
+          </ion-item>
+          <div id="note" *ngFor="let validation of
+      mensajes_validacion.pais_id">
+            <ion-note color="danger" *ngIf="getError('pais_id')[(validation.type)]">
+              <ion-icon name="information-circle-outline"></ion-icon> {{
+              validation.message }}
+            </ion-note>
+          </div>
+          <ion-item>
+            <ion-label position="floating" color="primary">Sitio Web</ion-label>
+            <ion-input type="text" formControlName="pagina" class="form-control"></ion-input>
+          </ion-item>
+          <div id="note" *ngFor="let validation of
+    mensajes_validacion.pagina">
+            <ion-note color="danger" *ngIf="getError('pagina')[(validation.type)]">
+              <ion-icon name="information-circle-outline"></ion-icon> {{
+              validation.message }}
+            </ion-note>
+          </div>
+          <ion-item>
+            <ion-label position="floating" color="primary">Duenio</ion-label>
+            <ion-input type="text" formControlName="duenio" class="form-control"></ion-input>
+          </ion-item>
+          <div id="note" *ngFor="let validation of
+  mensajes_validacion.duenio">
+            <ion-note color="danger" *ngIf="getError('duenio')[(validation.type)]">
+              <ion-icon name="information-circle-outline"></ion-icon> {{
+              validation.message }}
+            </ion-note>
+          </div>
+          <ion-item>
+            <ion-label position="floating" color="primary">Telefono</ion-label>
+            <ion-input type="text" formControlName="telefono" class="form-control"></ion-input>
+          </ion-item>
+          <div id="note" *ngFor="let validation of
+  mensajes_validacion.telefono">
+            <ion-note color="danger" *ngIf="getError('telefono')[(validation.type)]">
+              <ion-icon name="information-circle-outline"></ion-icon> {{
+              validation.message }}
+            </ion-note>
+          </div>
+          <ion-item>
+            <ion-label position="floating" color="primary">Ubicacion</ion-label>
+            <ion-input type="text" formControlName="direccion" class="form-control"></ion-input>
+          </ion-item>
+          <div id="note" *ngFor="let validation of
+  mensajes_validacion.direccion">
+            <ion-note color="danger" *ngIf="getError('direccion')[(validation.type)]">
+              <ion-icon name="information-circle-outline"></ion-icon> {{
+              validation.message }}
+            </ion-note>
+          </div>
+        </ion-col>
+        <ion-col size="12">
+          <p class="ion-text-center">
+            <ion-button type="submit" [disabled]="!compania.valid">Guardar</ion-button>
+          </p>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </form>
+</ion-content>

@@ -1,0 +1,33 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Sobre su produccion</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-card *ngIf="produccion as produccion">
+    <div class="center">
+      <img [src]="'https://picsum.photos/80/80?random=' + 0" alt="avatar" />
+    </div>
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">streamingDetalle</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-card-header class="center">
+    <ion-card-title>
+      <h3>{{ produccion.pelicula_id }}</h3>
+    </ion-card-title>
+  </ion-card-header>
+  <ion-card-content>
+    <ion-list>
+      <ion-item>
+        <ion-label>
+          <p>Direccion</p>
+          <h2>{{ produccion.compania_id }}</h2>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+  </ion-card-content>
+  </ion-card>
+</ion-content>

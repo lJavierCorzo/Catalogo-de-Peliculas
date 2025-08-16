@@ -1,0 +1,63 @@
+    /* Paleta de colores */
+    :root {
+        --negro-grisaceo: #272A2D;
+        --gris-claro: #E6E4DC;
+        --blanco: #FFFFFF;
+        --azul-medio: #347CCB;
+      }
+  
+      /* Estilos generales */
+      body {
+        background-color: var(--negro-grisaceo);
+        color: var(--gris-claro);
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+      }
+  
+      .title {
+        font-size: 24px;
+        font-weight: bold;
+        color: var(--blanco);
+        text-align: center;
+        margin: 10px 0;
+      }
+  
+      .logo-placeholder {
+        background-color: var(--blanco);
+        color: var(--negro-grisaceo);
+        text-align: center;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 5px;
+        padding: 20px;
+      }
+  
+      .info-label {
+        font-weight: bold;
+        color: var(--azul-medio);
+      }
+  
+      .info-content {
+        color: var(--gris-claro);
+      }
+  
+      a {
+        color: var(--gris-claro);
+        text-decoration: none;
+      }
+  
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .center-image {
+        display: flex;
+        justify-content: center; /* Centra horizontalmente */
+        align-items: center; /* Centra verticalmente si es necesario */
+      }
+      
+      .logo {
+        max-width: 100%; /* Ajusta el tamaño de la imagen para que no exceda el ancho del contenedor */
+        height: auto;    /* Mantiene la proporción de la imagen */
+      }

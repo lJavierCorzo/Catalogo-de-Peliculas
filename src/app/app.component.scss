@@ -1,0 +1,26 @@
+@font-face {
+    font-family: 'Teko';
+    src: url("../assets/fonts/fuente2.ttf"); //change url accordingly
+}
+
+:root {
+--ion-font-family: 'Teko';
+}
+
+.ion-color-personalizado {
+    --ion-color-base: #852929 !important;
+    --ion-color-base-rgb: 104,96,144 !important;
+    --ion-color-contrast: #ffffff !important;
+    --ion-color-contrast-rgb: 255,255,255 !important;
+    --ion-color-shade: #5c547f !important;
+    --ion-color-tint: #77709b !important;
+    }
+
+.ion-color-color2 {
+    --ion-color-base: #164128;
+	--ion-color-base-rgb: 22,65,40;
+	--ion-color-contrast: #ffffff;
+	--ion-color-contrast-rgb: 255,255,255;
+	--ion-color-shade: #133923;
+	--ion-color-tint: #2d543e;
+}

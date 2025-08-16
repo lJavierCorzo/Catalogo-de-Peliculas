@@ -1,0 +1,58 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Acerca de la Compania</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-card *ngIf="compania as compania">
+    <div class="center">
+      <img [src]="'https://picsum.photos/80/80?random=' + 0" alt="avatar" />
+    </div>
+    <ion-card-header class="center">
+      <ion-card-title>
+        <h3>{{ compania.nombre }}</h3>
+      </ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-list>
+        <ion-item>
+          <ion-label>
+            <p>Fundador</p>
+            <h2>{{ compania.duenio}}</h2>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-label>
+            <p>Direccion</p>
+            <h2>{{ compania.direccion }}</h2>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-label>
+            <p>Telefono</p>
+            <h2>{{ compania.telefono }}</h2>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-label>
+            <p>Pais</p>
+            <h2>{{ compania.pais_id }}</h2>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-label>
+            <p>Fundacion</p>
+            <h2>{{ compania.fundacion }}</h2>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-label>
+            <p>WebSite</p>
+            <h2>{{ compania.pagina }}</h2>
+          </ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

@@ -1,0 +1,25 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Plataforma
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-item button *ngFor="let plataforma of plataformas; let index">
+    <ion-avatar slot="start">
+      <img [src]="'https://picsum.photos/80/80?random=' + index" alt="avatar" />
+    </ion-avatar>
+
+    <ion-label class="ion-text-wrap">
+        <h3>{{plataforma.nombre}}</h3>
+    </ion-label>
+
+    <ion-button [routerLink]="['/plataforma-detalle', plataforma.plataforma_id]">
+      <ion-icon name="person-circle"></ion-icon>
+    </ion-button>
+    </ion-item>
+</ion-list>
+</ion-content>

@@ -1,0 +1,55 @@
+<ion-header>
+  <ion-toolbar color="personalizado">
+      <ion-title class="ion-text-center">Produccion</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+<form [formGroup]="produccion" (ngSubmit)="guardarDatos()">
+  <ion-grid>
+  <ion-row>
+      <ion-col size="12">
+      <ion-item>
+          <ion-label position="floating" color="primary">Pelicula</ion-label>
+          <ion-select formControlName="pelicula_id" class="form-control">
+          <ion-select-option *ngFor="let pelicula of peliculas"
+              value="{{pelicula.pelicula_id}}">
+              {{ pelicula.titulo }}
+          </ion-select-option>
+          </ion-select>
+      </ion-item>
+      <div id="note" *ngFor="let validation of
+          mensajes_validacion.pelicula_id">
+          <ion-note color="danger"
+          *ngIf="getError('pelicula_id')[(validation.type)]">
+          <ion-icon name="information-circle-outline"></ion-icon> {{
+          validation.message }}
+          </ion-note>
+      </div>
+      <ion-item>
+        <ion-label position="floating" color="primary">Compania</ion-label>
+        <ion-select formControlName="compania_id" class="form-control">
+        <ion-select-option *ngFor="let compania of companias"
+            value="{{compania.compania_id}}">
+            {{ compania.nombre }}
+        </ion-select-option>
+        </ion-select>
+    </ion-item>
+    <div id="note" *ngFor="let validation of
+        mensajes_validacion.compania_id">
+        <ion-note color="danger"
+        *ngIf="getError('compania_id')[(validation.type)]">
+        <ion-icon name="information-circle-outline"></ion-icon> {{
+        validation.message }}
+        </ion-note>
+    </div>
+      </ion-col>
+      <ion-col size="12">
+      <p class="ion-text-center">
+          <ion-button type="submit" [disabled]="!produccion.valid">Guardar</ion-button>
+      </p>
+      </ion-col>
+  </ion-row>
+  </ion-grid>
+</form>
+</ion-content>

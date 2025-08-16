@@ -1,0 +1,18 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color = 'color2'>
+    <ion-title>Acerca de la plataforma</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-card *ngIf="plataforma as plataforma">
+    <div class="center">
+      <img [src]="'https://picsum.photos/80/80?random=' + 0" alt="avatar" />
+    </div>
+    <ion-card-header class="center">
+      <ion-card-title>
+        <h3>{{ plataforma.nombre }}</h3>
+      </ion-card-title>
+    </ion-card-header>
+  </ion-card>
+</ion-content>

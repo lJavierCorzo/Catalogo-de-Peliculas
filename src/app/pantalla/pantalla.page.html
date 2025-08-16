@@ -1,0 +1,67 @@
+    <ion-content>
+        <!-- Imagen de la serie y título -->
+        <ion-grid *ngIf="pelicula as pelicula">
+          <ion-row>
+            <ion-col size="12" class="center-image">
+              <img src="{{pelicula.poster}}" alt="Logo de Pelicula" class="logo">
+            </ion-col>
+          </ion-row>
+
+          <ion-row>
+            <ion-col size="12">
+              <div class="title">{{pelicula.titulo}}</div>
+            </ion-col>
+          </ion-row>
+          
+          <!-- Sección Donde Ver -->
+          <ion-row>
+            <ion-col size="12" class="section-header">
+              <h2>DONDE VER</h2>
+            </ion-col>
+          </ion-row>
+          <ion-row>
+            <ion-col size="6" class="center-image" *ngFor="let plata of pelicula.streaming">
+              <img src="{{plata}}" alt="Logo de la Plataforma" class="logo">
+            </ion-col>
+          </ion-row>
+
+          <!-- Sección Disponibilidad -->
+          <ion-row>
+            <ion-col size="12" class="section-header">
+              <h2>DISPONIBILIDAD</h2>
+            </ion-col>
+          </ion-row>
+          <ion-row>
+            <ion-col size="12">
+              <ion-card>
+                <ion-card-content>
+                  Disponible por tiempo indefinido
+                </ion-card-content>
+              </ion-card>
+            </ion-col>
+          </ion-row>
+
+          <!-- Sección Acerca de -->
+          <ion-row>
+            <ion-col size="12" class="section-header">
+              <h2>ACERCA DE</h2>
+            </ion-col>
+          </ion-row>
+          <ion-row>
+            <ion-col size="12">
+              <ion-card>
+                <ion-card-content>
+                  Producida por 
+                  <h2>{{pelicula.compa?.nombre}}</h2>
+                </ion-card-content>
+                <ion-button 
+                expand="full" 
+                color="success" 
+                [routerLink]="['/pantalla2', pelicula.compa?.compania_id]">
+                Ver más
+              </ion-button>
+            </ion-card>
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+    </ion-content>
